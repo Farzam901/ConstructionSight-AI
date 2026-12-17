@@ -1,0 +1,64 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!tests/accessories/.env.test
+
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor & tool metadata
+.vscode/
+.idea/
+.claude/
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Datasets, backups, and demo videos
+data/
+Database Backup + Demo Video/
+*.rar
+*.zip
+*.mp4
+*.avi
+*.mov
+*.backup
+*.sql
+
+# Runtime generated media, reports, uploads, and ReID galleries
+backend/media/
+backend/reports/
+backend/uploads/
+backend/data/
+backend/.tmp_reid_test_gallery/
+backend/.ultralytics/
+backend/Ultralytics/
+
+# ML training runs & experiment tracking (keep core .pt weights)
+backend/app/ml/models/**/mlflow/
+backend/app/ml/models/**/runs/
+
+# Generated test reports & Playwright artifacts
+tests/accessories/reports/
+frontend/playwright-report/
+frontend/test-results/

@@ -1,0 +1,1 @@
+{"uuid": "c95acde1-e478-4aef-b645-d2f9e72de9e0", "children": ["c5e3955b-fff3-462e-a79c-7816650dac1c"], "befores": [{"name": "_wire_factory_session", "status": "passed", "start": 1778332039113, "stop": 1778332039113}], "afters": [{"name": "_wire_factory_session::0", "status": "passed", "start": 1778332039319, "stop": 1778332039319}], "start": 1778332039113, "stop": 1778332039319}
